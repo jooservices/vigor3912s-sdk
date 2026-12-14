@@ -55,6 +55,7 @@ export interface SessionPolicy {
 export const defaultTransportPolicy: TransportPolicy = {
   allowedHostKinds: ["private-lan"],
   port: 22,
+  // eslint-disable-next-line @typescript-eslint/no-deprecated -- Required for compatibility until the next major version.
   connectTimeoutMs: 15_000,
   allowAgentForwarding: false,
 };
